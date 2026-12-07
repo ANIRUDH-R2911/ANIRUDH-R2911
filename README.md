@@ -7,7 +7,7 @@
 
 # Hey there 👋
 
-### Computer Vision • Machine Learning • Robotics
+### GenAI • Computer Vision • Machine Learning • Robotics
 
 **MS in Autonomy @ Purdue University**
 
@@ -30,23 +30,21 @@
 🔬 Building intelligent systems that solve real-world problems through AI and perception
 
 🌱 **Currently Working On**
-- Accessible Food Bank Assistant (Gemini + RAG + AI)
+- AI research navigator (Development stage)
 - Computer Vision Applications
 - Deep Learning Pipelines
-- Robotics Perception Systems
 
 💡 **Areas of Interest**
 - GenAI products and solutions
+- Edge AI Deployment
 - Autonomous Systems
 - Object Detection & Tracking
-- Edge AI Deployment
 
 📫 **Open To**
 - AI Engineer Roles
 - GenAI Engineer Roles
 - Computer Vision Engineer Roles
 - Machine Learning Engineer Roles
-- Robotics & Autonomy Opportunities
 
 ---
 
